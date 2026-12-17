@@ -1,0 +1,82 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #2563eb;
+    font-size: 36px;
+}
+
+.summary {
+    background: #2563eb;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.summary h1 {
+    font-size: 40px;
+}
+
+.friends {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.friend-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.friend-card p {
+    color: #16a34a;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.balance {
+    background: white;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.balance p {
+    color: #475569;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .friends {
+        grid-template-columns: 1fr;
+    }
+}
